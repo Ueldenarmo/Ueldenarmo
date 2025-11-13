@@ -1,4 +1,4 @@
-Hi! My name is Valeria Mironova
+🌕 Valeria Mironova
 =========================================================================================================================================
 
 Beginner Frontend Developer and Narrative Designer
